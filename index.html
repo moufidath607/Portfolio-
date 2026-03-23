@@ -1,0 +1,274 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" >
+<head>
+	<title>Moufidath IBIKOUNLE-Portfolio</title>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+<script src="script.js"></script>
+</head>
+     <style>
+     	
+      
+     	*{
+     		margin:0;
+     		padding: 0;
+     		box-sizing: border-box;
+     		font-family: Arial, sans-serif;
+     	}
+
+     	body{
+     		background: #f4f6f9;
+     		color: #333;
+     		margin: 0;
+     		padding: 40px;
+     		font-family: Arial;
+     	}
+
+     	nav{
+     		display: flex;
+     		justify-content: space-between;
+     		align-items: center;
+     		padding: 20px 60px;
+     		background: #111;
+     		color: white;
+     	}
+        
+        nav ul{
+        	display: flex;
+        	list-style: none;
+        }
+
+     	nav ul li{
+     		margin-left: 20px;
+     	}
+        
+        nav ul li a{
+        	color: white;
+        	text-decoration: none;
+        }
+
+        header{
+        	text-align: center;
+        	padding: 80px 20px;
+        	background: linear-gradient(135deg,#0077ff,#00c6ff);
+        	color: white;
+        }
+
+        section{
+        	padding: 60px;
+        }
+
+        h2{
+        	margin-bottom: 20px;
+        }
+        
+        /*Disposition des cartes*/
+
+        .cards{
+        	display: grid;
+        	grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        	gap: 20px;
+        }
+
+        /*style carte*/
+
+        .card{
+        	background: white;
+        	padding: 25px;
+        	border-radius: 12px;
+        	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        	transform: translateY(40px);
+        	animation: ouvrir 0.8s ease forwards;
+        }
+
+        /*animation progressive*/
+        .card:nth-child(1){animation-delay: 0.3s};
+        .card:nth-child(2){animation-delay: 0.6s};
+        .card:nth-child(3){animation-delay: 0.9s};
+        .card:nth-child(4){animation-delay: 1.2s};
+        .card:nth-child(5){animation-delay: 1.5s};
+        .card:nth-child(6){animation-delay: 1.8s};
+        .card:nth-child(7){animation-delay: 2.1s};
+        .card:nth-child(8){animation-delay: 2.4s};
+
+        /*animation ouverture*/
+        @keyframes ouvrir{
+        	from{
+        		opacity: 0;
+        		transform: translateY(40px);
+        	}
+
+        	to{
+        		opacity: 1;
+        		transform: translateY(0);
+        	}
+        }
+
+        /*effet flottant*/
+
+        .card:hover{
+        	transform: translateY(-10px)scale(1. 03);
+        	box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        	transition: 0 .3s;
+        }
+
+        .projects-container{
+        	display: grid;
+        	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        	gap: 20px;
+        }
+
+        .project{
+        	background: white;
+        	padding: 20px;
+        	border-radius: 10px;
+        	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .loader{
+        	position: fixed;
+        	width: 100%;
+        	height: 100vh;
+        	background: white;
+        	color: white;
+        	display: flex;
+        	justify-content: center;
+        	align-items: center;
+        	font-size: 30px;
+        	z-index: 1000;
+        }
+
+        footer{
+        	text-align: center;
+        	padding: 30px;
+        	background: #111;
+        	color: white;
+        }
+
+        .whatsapp{
+        	display: inline-block;
+        	margin-top: 15px;
+        	padding: 12px 20px;
+        	background: #25D366;
+        	color: white;
+        	text-decoration: none;
+        	border-radius: 8px;
+        	font-weight: bold;
+        }
+
+        .gmail{
+        	display: inline-block;
+        	margin-top: 15px;
+        	padding: 12px 20px;
+        	background: darkred;
+        	color: white;
+        	text-decoration: none;
+        	border-radius: 8px;
+        	font-weight: bold;
+        }
+
+        .telephone{
+        	display: inline-block;
+        	margin-top: 15px;
+        	padding: 12px 20px;
+        	background:royalblue;
+        	color: white;
+        	text-decoration: none;
+        	border-radius: 8px;
+        	font-weight: bold;
+        }
+
+     </style>
+   
+   <script>
+   	const cards=document.querySelectorAll("card");
+   	cards.forEach((card,index)=>{
+   		setTimeout(()=>{
+   			card.classList.add("show");
+   		},index*400);//400ms entre chaque carte
+   	});
+   </script>
+
+
+<body>
+	
+
+
+	<nav>
+		<h2>Moufidath Cornelie IBIKOUNLE</h2>
+		<ul>
+			<li><a href="#about">A propos</a></li>
+			<li><a href="#skills">Compétences</a></li>
+			<li><a href="#projects">Projets</a></li>
+			<li><a href="#contact">Contact</a></li>
+			<li><a href="#cv">CV</a></li>
+		</ul>
+	</nav>
+
+	<header>
+		<h1>MOUFIDATH</h1>
+		<p>Etudiante en Deuxième année d'Informatique de Gestion</p>
+	</header>
+
+	<section id="about">
+		<h2>A propos</h2>
+		<p>Je m'appelle <strong>IBIKOUNLE Moufidath Cornelie</strong>, je suis née le <strong>30/04/07</strong> à <em>Cotonou</em> lieu où j'ai passé une partie de mon enfance avant d'atterrir à <em>Pahou</em> où je réside actuellement avec mes parents. Je suis l'aînée d'une fratrie de deux filles. Depuis toute petite j'avais pleins de rêves d'avenir. Mais hélas... Au début je rêvais de devenir une mécanicienne et pas n'importe laquelle, une mécanicienne précisement d'avion. Plus tard j'ai planché pour la médécine précisement pour la cardiologie. Je nourrissais ce rêve jusqu'à pas longtemps . Après l'obtention de mon baccalauréat je n'eus malheureusement pas la moyenne nécessaire en Maths, Physique et SVT pour entrer à la FSS en tant que boursière. Ne voulant pas abandonné ce rêve je me suis donc lancé dans le concours d'entrée à l'InMeS option sage-femme. Malheureusement ou Heureusement pour moi je ne fus également pas retenue pour le concours. Je décidai donc de faire le choix de filière qui avait débuté. Avec l'aide de mes parents je choisis donc de faire l'informatique à l'ENEAM plus précisement l'Administration des Réseaux Informatiques. Ainsi donc je me retrouvai classée en tant que boursière à l'ENEAM. Ainsi donc commence pour moi une nouvelle aventure pleine de fou rire et surtout d'acquisition de nouvelles connaissances pour moi. Jusque là je ne regrette pas mon choix et je compte aller jusqu'au bout. Qui aurait crû qu'un jour je serai entrain de faire l'informatique?  Mdrrr personne je crois. C'est juste la volonté de Dieu qui s'accomplit et je lui en suis très reconnaissante. Aujourd'hui je suis en deuxièeme année d'informatique à l'ENEAM et je prépare mon stage académique de deuxième année. Voilàààà un peu donc la petite histoire derrière Moufiiiiii. Bisouuuuuuuuuuuuuu!!!!!</p>		
+	</section>
+
+	<section id="skills">
+	     <h2>Compétences</h2>
+         <div class="cards">
+	     <div class="card">Base de réseaux informatique</div>
+	     <div class="card">Mise en place et simulation de réseau dans Cisco Packet Tracer</div>
+	     <div class="card">Base en maintenance informatique</div>
+	     <div class="card">Maîtrise de logiciel: Word, Excel, PowerPoint</div>
+	     <div class="card">Langage: Python</div>
+	     <div class="card">Outils de création Web: HTML/CSS</div>
+	     <div class="card">Comptabilité générale</div>
+	     <div class="card">Langues: Anglais(niveau A2 CEBELAE), Français(courant)</div>
+	     </div>		
+	</section>
+
+	<section id="projects">
+		<h2>Projets</h2>
+
+		<div class="projects-container">
+
+		<div class="project">
+			<h3>Projet universitaire</h3>
+			<p>Création et design d'un site web avec HTML/CSS et publication en ligne.</p>
+			<p><a href="https://moufidathcornelie.229.netlify.app">Consultable ici</a></p>
+		</div>
+		
+		</div>
+	</section>
+
+	<section id="contact">
+		<h2>Contact</h2>
+		
+		<p><a href="mailto:moufidath607@gmail.com" class="gmail">Me contacter par mail</a></p>
+		
+        <p><a href="tel:+2290144825665" class="telephone">Appeler maintenant</a></p>
+		
+		<p><a href="https://wa.me/22963777750?text=Bonjour%20je%20viens%20de%20voir%20votre%20portfolio%20et%20je%20souhaite%20vous%20contacter" class="whatsapp">Me contacter sur Whatsapp</a></p>
+	</section>
+
+	<section id="cv">
+		<h2>CV</h2>
+		<p>Vous avez le choix entre visiter mon CV et le télécharger</p>
+		<a href="CV Professionel Moufi.pdf" target="_blank" class="btn-cv">Voir mon CV</a>
+		<a href="CV Professionel Moufi.pdf" download class="btn-cv">Télécharger mon CV</a>
+	</section>
+
+	<footer>
+		<p>2026 Moufidath</p>
+	</footer>
+
+<script>
+	//Quand la page est totalement chargée
+window.addEventListener("load", function(){document.querySelector(".loader").style.display="none";});
+</script>	
+
+</body>
+</html>
+	
